@@ -1,0 +1,28 @@
+# Gradle缓存文件
+.gradle/
+build/
+app/build/
+
+# AndroidStudio配置缓存
+.idea/
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# 本地SDK路径（每个人电脑不同，禁止上传）
+local.properties
+
+# 编译产物、安装包
+*.apk
+*.aab
+/captures
+.externalNativeBuild
+.cxx
+
+# 系统隐藏文件
+.DS_Store
+Thumbs.db
